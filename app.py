@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import numpy as np
 from sklearn.ensemble import RandomForestRegressor
 import math
 from datetime import datetime
@@ -10,10 +9,10 @@ from langchain_core.messages import HumanMessage, SystemMessage
 import difflib
 
 # Idhi kachitanga FIRST streamlit command ayyundali! Deeni mundu st.title undakudadu.
-st.set_page_config(page_title="FarmLink Local", layout="wide", page_icon="🌾")
+st.set_page_config(page_title="PEDDI FARMS", layout="wide", page_icon="🌾")
 
 # Aa taruvathenu nuvvu title ivvali
-st.title("FarmLink Local: Connecting Farmers and Buyers in Your Area")
+st.title("PEDDI FARMS: Connecting Farmers and Buyers in Your Area")
 
 # --- Custom CSS for Styling ---
 st.markdown("""
