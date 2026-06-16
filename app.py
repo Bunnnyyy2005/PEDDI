@@ -8,11 +8,7 @@ from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage, SystemMessage
 import difflib
 
-# Idhi kachitanga FIRST streamlit command ayyundali! Deeni mundu st.title undakudadu.
 st.set_page_config(page_title="PEDDI FARMS", layout="wide", page_icon="🌾")
-
-# Aa taruvathenu nuvvu title ivvali
-st.title("PEDDI FARMS: Connecting Farmers and Buyers in Your Area")
 
 # --- Custom CSS for Styling ---
 st.markdown("""
@@ -36,11 +32,11 @@ DEFAULT_STOCK = [
     {"id": 1, "farmer": "Lakshmi Ganesh Stores", "crop": "Tomato", "qty": 140, "price": 24, "area": "Madhurawada", "harvest": "2026-06-15", "notes": "Fresh, crates ready"},
     {"id": 2, "farmer": "Avinash HOMES", "crop": "Spinach", "qty": 80, "price": 18, "area": "MVP Colony", "harvest": "2026-06-16", "notes": "Same-day harvest"},
     {"id": 3, "farmer": "PEDDI Fields", "crop": "Rice", "qty": 520, "price": 41, "area": "Gajuwaka", "harvest": "2026-06-10", "notes": "New season grain"},
-    {"id": 4, "farmer": "Dibya Vegetables", "crop": "Tomato", "qty": 300, "price": 20, "area": "Gajuwaka", "harvest": "2026-06-12", "notes": "Medium grade"},
+    {"id": 4, "farmer": "Dakait Foods", "crop": "Tomato", "qty": 300, "price": 20, "area": "Gajuwaka", "harvest": "2026-06-12", "notes": "Medium grade"},
     {"id": 5, "farmer": "Swarna kumari foods", "crop": "Onion", "qty": 300, "price": 20, "area": "Rushikonda", "harvest": "2026-06-12", "notes": "Medium grade"},
-    {"id": 6, "farmer": "puspha saruku", "crop": "Cabbage", "qty": 220, "price": 30, "area": "Gajuwaka", "harvest": "2026-06-10", "notes": "New season grain"},
-    {"id": 7, "farmer": "Chikiri cauliflowers", "crop": "Cauliflower", "qty": 200, "price": 25, "area": "MVP Colony", "harvest": "2026-06-11", "notes": "New season grain"},
-    {"id": 8, "farmer": "Hamza ali mazaari", "crop": "Onion", "qty": 200, "price": 22, "area": "MVP Colony", "harvest": "2026-06-11", "notes": "New season grain"}
+    {"id": 6, "farmer": "Puspha Saruku", "crop": "Cabbage", "qty": 220, "price": 30, "area": "Gajuwaka", "harvest": "2026-06-10", "notes": "New season grain"},
+    {"id": 7, "farmer": "Baloch Stores", "crop": "Cauliflower", "qty": 200, "price": 25, "area": "MVP Colony", "harvest": "2026-06-11", "notes": "New season grain"},
+    {"id": 8, "farmer": "Hamza Homes", "crop": "Onion", "qty": 200, "price": 22, "area": "MVP Colony", "harvest": "2026-06-11", "notes": "New season grain"}
 ]
 
 if 'role' not in st.session_state:
